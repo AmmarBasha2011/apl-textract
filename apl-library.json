@@ -1,0 +1,20 @@
+{
+  "name": "textract",
+  "package": "textract",
+  "version": "1.0.0",
+  "title": "مكتبة textract — مكتبة textract للغة APL للغة APL",
+  "description": "مكتبة textract للغة APL. كلمات عربية للغة APL تلف حزمة textract.",
+  "entry": "textract_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "textract"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "textract"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-textract"
+}
